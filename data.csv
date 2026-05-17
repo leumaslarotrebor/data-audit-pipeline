@@ -1,0 +1,11 @@
+job_title,company,location,salary,posted_date,required_skills
+Data Engineer,Google,Bangalore,120000,2024-01-15,"Python,SQL,Spark"
+Data Analyst,Amazon,Chennai,85000,2024-01-20,"SQL,Excel,Tableau"
+Data Engineer,Microsoft,,95000,2024-02-01,"Python,SQL"
+ML Engineer,Netflix,Mumbai,150000,,""
+Data Engineer,Flipkart,Bangalore,90000,2024-02-10,"Python,Kafka,SQL"
+Data Analyst,Swiggy,Chennai,,2024-02-15,"SQL,Python"
+Data Engineer,Google,Bangalore,120000,2024-01-15,"Python,SQL,Spark"
+Data Engineer,Zomato,,80000,2024-03-01,"Python,SQL"
+,TCS,Chennai,60000,2024-03-05,"Java,SQL"
+Data Engineer,Infosys,Bangalore,70000,2024-03-10,"Python,SQL"
